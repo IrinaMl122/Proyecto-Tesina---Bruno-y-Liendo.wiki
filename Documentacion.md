@@ -1,16 +1,16 @@
 # **_WIKI PROYECTO TESINA BRUNO Y LIENDO_**
 ---
-# **Documentacion**
+# _Documentacion_
 En esta pagina pondremos los links de las carpetas y documentos correspondientes en los que estará toda la documentacion del proyecto, la cual incluye informe, diagramas, diseños, documentos tecnicos y demas documentos importantes para la formacion de nuestra tesis
 ---
-## **_Carpetas_**
+## **_CARPETAS:_**
 
-### **CARPETA PROYECTO TESINA**
+### _CARPETA PROYECTO TESINA_
 https://drive.google.com/drive/folders/1WpxwWaLnxy0Ijp9ENfDgMsROwvwXk7Xw?usp=drive_link
 
-### **CARPETA DOCUMENTACION**
+### _CARPETA DOCUMENTACION_
 
-### **CARPETA IMAGENES/ARCHIVOS**
+### _CARPETA IMAGENES/ARCHIVOS_
 
 
 ---
