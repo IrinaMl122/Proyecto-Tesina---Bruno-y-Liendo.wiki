@@ -14,10 +14,13 @@ _En esta pagina pondremos los links de las carpetas y documentos correspondiente
 https://drive.google.com/drive/folders/1WpxwWaLnxy0Ijp9ENfDgMsROwvwXk7Xw?usp=drive_link
 
 ### _CARPETA DOCUMENTACION_
+https://drive.google.com/drive/folders/1Tm00genZ-9nPgyzTrb4c-Jtqxa0BZFw8?usp=sharing
 
 ### _CARPETA IMAGENES/ARCHIVOS_
+https://drive.google.com/drive/folders/17ECcLf8ae2jTdh4vDchhdly80qRxI3UO?usp=sharing
 
 ### _CARPETA SPRINTS_
+https://drive.google.com/drive/folders/1LQibpNy3WXX55AeEAlsWZVfB_Psodcka?usp=sharing
 
 ***
 
@@ -31,4 +34,3 @@ https://drive.google.com/drive/folders/1WpxwWaLnxy0Ijp9ENfDgMsROwvwXk7Xw?usp=dri
 
 ### _SPRINTS_
 
-### _TESTING_
