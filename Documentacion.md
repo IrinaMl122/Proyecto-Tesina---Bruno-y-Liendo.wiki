@@ -2,7 +2,7 @@
 ---
 # _Documentacion_
 
-En esta pagina pondremos los links de las carpetas y documentos correspondientes en los que estará toda la documentacion del proyecto, la cual incluye informe, diagramas, diseños, documentos tecnicos y demas documentos importantes para la formacion de nuestra tesis
+### En esta pagina pondremos los links de las carpetas y documentos correspondientes en los que estará toda la documentacion del proyecto, la cual incluye informe, diagramas, diseños, documentos tecnicos y demas documentos importantes para la formacion de nuestra tesis
 ---
 ## **_CARPETAS:_**
 
