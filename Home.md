@@ -2,4 +2,4 @@
 ---
 # _Gestor de tareas y proyectos_
 
-![pixlr-image-generator-685c0fccda491a65be316669](https://github.com/user-attachments/assets/e139f06a-e468-4fa1-a501-b5b17d926d95)
+![pixlr-image-generator-685c0ffe5c9d1a1a1838c92f](https://github.com/user-attachments/assets/ad016743-9893-462f-910b-82fd6542b788)
