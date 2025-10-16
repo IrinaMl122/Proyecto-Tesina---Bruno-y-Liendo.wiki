@@ -44,3 +44,6 @@ https://docs.google.com/document/d/1zqkVS292L0VgKnYZEmfwiT8IVI_0tU5w0QMlTgo_tYs/
 ### _SPRINTS_
 https://docs.google.com/document/d/1eq3JXhO7CTpNOp70xst5sHXPPrnCwQEQCE2gdYe_oX4/edit?usp=sharing
 https://docs.google.com/document/d/1sHbPTNcXdZ4hcaPnwRwngKvohYSgrNr3569A_ovw6f8/edit?usp=sharing
+
+### _INFORME TECNICO_
+https://docs.google.com/document/d/13JKnUT0cX-TRou-_0a6Gl3FkKoYrVzTxIobiUssLs9I/edit?tab=t.0
